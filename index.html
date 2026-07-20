@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Become a UN Online Volunteer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#C0221B;
+    --cream:#F7F1E6;
+    --black:#161311;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--cream);
+    color:var(--black);
+    font-family:'DM Sans', sans-serif;
+    line-height:1.6;
+    padding:0 0 60px 0;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:0 24px;}
+
+  header{
+    background:var(--black);
+    color:var(--cream);
+    padding:56px 24px 40px;
+    text-align:center;
+    border-bottom:8px solid var(--red);
+  }
+  header .tag{
+    font-family:'DM Sans', sans-serif;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    font-size:13px;
+    color:var(--red);
+    margin-bottom:14px;
+  }
+  h1{
+    font-family:'Anton', sans-serif;
+    font-weight:400;
+    text-transform:uppercase;
+    font-size:clamp(34px, 7vw, 56px);
+    line-height:1.05;
+    letter-spacing:0.5px;
+  }
+  header p.sub{
+    margin-top:16px;
+    font-size:16px;
+    opacity:0.8;
+    max-width:480px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .cta-block{
+    background:var(--red);
+    color:var(--cream);
+    text-align:center;
+    padding:32px 24px;
+    margin:0;
+  }
+  .cta-block .label{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-weight:700;
+    opacity:0.85;
+    margin-bottom:10px;
+  }
+  .cta-block a.link-btn{
+    display:inline-block;
+    background:var(--cream);
+    color:var(--red);
+    font-family:'Anton', sans-serif;
+    text-transform:uppercase;
+    font-size:22px;
+    letter-spacing:1px;
+    padding:16px 36px;
+    border-radius:6px;
+    text-decoration:none;
+    margin-top:6px;
+    transition:transform 0.15s ease;
+  }
+  .cta-block a.link-btn:hover{ transform:scale(1.03); }
+  .cta-block .url-plain{
+    display:block;
+    margin-top:12px;
+    font-size:13px;
+    opacity:0.75;
+    word-break:break-all;
+  }
+
+  section{ padding:44px 0 0; }
+  .section-label{
+    font-family:'Anton', sans-serif;
+    text-transform:uppercase;
+    font-size:12px;
+    letter-spacing:3px;
+    color:var(--red);
+    margin-bottom:8px;
+  }
+  h2{
+    font-family:'Anton', sans-serif;
+    font-weight:400;
+    text-transform:uppercase;
+    font-size:28px;
+    margin-bottom:20px;
+    letter-spacing:0.3px;
+  }
+
+  .steps{ list-style:none; counter-reset:step; }
+  .steps li{
+    counter-increment:step;
+    display:flex;
+    gap:18px;
+    padding:20px 0;
+    border-bottom:1px solid rgba(22,19,17,0.12);
+  }
+  .steps li:last-child{ border-bottom:none; }
+  .steps li::before{
+    content:counter(step);
+    font-family:'Anton', sans-serif;
+    font-size:26px;
+    color:var(--cream);
+    background:var(--black);
+    width:44px;
+    height:44px;
+    min-width:44px;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .steps li .step-body strong{
+    display:block;
+    font-size:17px;
+    margin-bottom:4px;
+  }
+  .steps li .step-body span{
+    font-size:15px;
+    opacity:0.85;
+  }
+  .steps li .step-body a{
+    color:var(--red);
+    font-weight:700;
+    text-decoration:none;
+    border-bottom:1.5px solid var(--red);
+  }
+
+  .req-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin-top:8px;
+  }
+  .req-card{
+    background:#fff;
+    border:1.5px solid rgba(22,19,17,0.1);
+    border-radius:10px;
+    padding:16px 18px;
+  }
+  .req-card .num{
+    font-family:'Anton', sans-serif;
+    color:var(--red);
+    font-size:13px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    margin-bottom:6px;
+    display:block;
+  }
+  .req-card p{ font-size:14.5px; }
+
+  .note{
+    background:#fff;
+    border-left:5px solid var(--red);
+    padding:18px 20px;
+    border-radius:4px;
+    font-size:14.5px;
+    margin-top:10px;
+  }
+  .note strong{ display:block; margin-bottom:4px; font-size:14px; text-transform:uppercase; letter-spacing:1px; color:var(--red); }
+
+  .source{
+    font-size:13px;
+    opacity:0.65;
+    margin-top:6px;
+  }
+
+  footer{
+    text-align:center;
+    margin-top:56px;
+    padding:0 24px;
+  }
+  footer .final-btn{
+    display:inline-block;
+    background:var(--black);
+    color:var(--cream);
+    font-family:'Anton', sans-serif;
+    text-transform:uppercase;
+    font-size:18px;
+    letter-spacing:1px;
+    padding:16px 32px;
+    border-radius:6px;
+    text-decoration:none;
+    margin-top:10px;
+  }
+  footer p{ font-size:13px; opacity:0.7; margin-top:16px; }
+
+  @media (max-width:480px){
+    .req-grid{ grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="tag">Remote · Global · Skills-Based</div>
+  <h1>Become a UN<br>Online Volunteer</h1>
+  <p class="sub">Volunteer remotely with the United Nations — no relocation, no fees, open to anyone 18+ anywhere in the world.</p>
+</header>
+
+<div class="cta-block">
+  <div class="label">Official Application Portal</div>
+  <a class="link-btn" href="https://app.unv.org" target="_blank" rel="noopener">app.unv.org</a>
+  <span class="url-plain">https://app.unv.org — UNV Unified Volunteering Platform (UVP)</span>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <div class="section-label">Before You Start</div>
+    <h2>Who Can Apply</h2>
+    <div class="req-grid">
+      <div class="req-card">
+        <span class="num">Age</span>
+        <p>18+ for Online Volunteering assignments (remote roles). International on-site assignments require 25+.</p>
+      </div>
+      <div class="req-card">
+        <span class="num">Location</span>
+        <p>Anyone, anywhere in the world — all you need is a device and internet access.</p>
+      </div>
+      <div class="req-card">
+        <span class="num">Background</span>
+        <p>No specific degree required — each assignment lists its own skill/experience needs.</p>
+      </div>
+      <div class="req-card">
+        <span class="num">Cost</span>
+        <p>Completely free to register and apply. It's unpaid volunteer work, not a job.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Application Process</div>
+    <h2>5 Steps to Apply</h2>
+    <ul class="steps">
+      <li>
+        <div class="step-body">
+          <strong>Go to the UVP</strong>
+          <span>Visit <a href="https://app.unv.org" target="_blank" rel="noopener">app.unv.org</a> — this is UNV's official Unified Volunteering Platform.</span>
+        </div>
+      </li>
+      <li>
+        <div class="step-body">
+          <strong>Create your profile</strong>
+          <span>Register and build your profile in the Global Talent Pool — skills, experience, languages, and interests.</span>
+        </div>
+      </li>
+      <li>
+        <div class="step-body">
+          <strong>Browse Online Volunteering assignments</strong>
+          <span>The platform lists both on-site and online assignments — use the filter to switch between them and select "Online" for remote roles. Options span writing, graphic design, research, translation, data, teaching, and more.</span>
+        </div>
+      </li>
+      <li>
+        <div class="step-body">
+          <strong>Apply to a matching assignment</strong>
+          <span>Open a listing that fits your skills, review its specific requirements, and click "Apply."</span>
+        </div>
+      </li>
+      <li>
+        <div class="step-body">
+          <strong>Wait for selection</strong>
+          <span>The hosting organization (a UN entity, NGO, or government body) reviews applicants and selects volunteers directly — UNV doesn't assign you a role.</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-label">Good to Know</div>
+    <h2>Fine Print</h2>
+    <div class="note">
+      <strong>Not employment</strong>
+      Online Volunteers are not under contract with UNV or the hosting organization — this is unpaid, remote volunteer work, not a job or internship.
+    </div>
+    <div class="note" style="margin-top:14px;">
+      <strong>What you get</strong>
+      Real project experience, an e-certificate of appreciation on completion, and a global professional network — no salary or stipend.
+    </div>
+    <p class="source">Verified against unv.org's official "Become an Online Volunteer" page and app.unv.org (live as of July 2026).</p>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p style="font-size:14px; opacity:0.85;">Ready to find your assignment?</p>
+    <a class="final-btn" href="https://app.unv.org" target="_blank" rel="noopener">Apply at app.unv.org →</a>
+    <p>Free to join · No relocation needed · Open worldwide</p>
+
+    <div style="margin-top:36px; padding-top:24px; border-top:1px solid rgba(22,19,17,0.15);">
+      <p style="font-size:14px; font-weight:700; opacity:0.9; margin-bottom:2px;">Unnati Tripathi</p>
+      <p style="font-size:13px; opacity:0.75; margin-bottom:8px;">CEO &amp; Co-Founder, Maester Labs</p>
+      <p style="font-size:13px; opacity:0.75; margin-bottom:14px;">
+        <a href="https://instagram.com/aiwithunnati" target="_blank" rel="noopener" style="color:var(--red); text-decoration:none; font-weight:700;">@aiwithunnati</a>
+      </p>
+      <p style="font-size:11.5px; opacity:0.55;">© 2026 Unnati Tripathi. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
